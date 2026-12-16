@@ -11,4 +11,4 @@ Run it:
 
 ## Intentionally seeded issues
 
-This app contains deliberate security problems so the Security Testing Agent scanners and the Remediation Agent have something to find and fix. Do not deploy it outside a demo. See SEEDED_ISSUES.md.
+This app contains deliberate security problems so the Security Testing Agent scanners and the Remediation Agent have something to find and fix. Do not deploy it outside a demo just a test. See SEEDED_ISSUES.md.
