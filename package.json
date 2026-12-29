@@ -8,8 +8,9 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
+    "dayjs": "1.11.10",
     "express": "4.18.2",
-    "lodash": "4.17.15"
+    "lodash": "4.17.21"
   },
   "license": "MIT"
 }
